@@ -23,4 +23,4 @@ Implementación del Juego de la Vida de Conway utilizando Rust y Raylib.
 
 ## Demostración
 
-![Game of Life](game_of_life.gif)
+![Game of Life](Game_of_life.gif)
